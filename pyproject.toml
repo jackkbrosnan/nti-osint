@@ -1,0 +1,10 @@
+[project]
+name = "nti-osint"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "haversine>=2.8",
+    "requests>=2.31",
+]

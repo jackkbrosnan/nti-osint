@@ -1,0 +1,26 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Runtime data
+nti_osint.db
+*.db
+*.db-shm
+*.db-wal
+
+# Secrets -- never commit API keys or webhook URLs
+.env
+
+# OS / editor noise
+.DS_Store
+
+# Internal planning documents (not codebase artifacts)
+*.docx
+NTI_OSINT_Pipeline_Project_Plan.txt

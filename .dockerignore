@@ -1,0 +1,28 @@
+# Secrets and local config -- never bake into image
+.env
+.python-version
+
+# Database -- lives on the named volume, not in the image
+*.db
+*.db-shm
+*.db-wal
+
+# Raw source data -- nuclear_sites.csv IS needed; these large files are not
+data/sites/*.xlsx
+data/sites/global_power_plant_database.csv
+data/prepare_sites.py
+
+# Python cache
+__pycache__
+**/__pycache__
+*.pyc
+*.pyo
+
+# Git
+.git
+.gitignore
+
+# Dev / docs
+*.docx
+NTI_OSINT_Pipeline_Project_Plan.txt
+README.md

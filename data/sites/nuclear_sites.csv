@@ -1,0 +1,196 @@
+site_name,country,lat,lon,site_type,operational,alert_sensitivity,source,notes
+ATUCHA I,Argentina,-33.967,-59.2059,reactor,1,standard,WRI,370 MW capacity
+ATUCHA II,Argentina,-33.9674,-59.2045,reactor,1,standard,WRI,745 MW capacity
+EMBALSE,Argentina,-32.2316,-64.4422,reactor,1,standard,WRI,648 MW capacity
+Armenian-2,Armenia,40.1805,44.1498,reactor,1,standard,WRI,375 MW capacity
+DOEL 4,Belgium,51.3254,4.2597,reactor,1,standard,WRI,2910 MW capacity
+TIHANGE 1N,Belgium,50.5342,5.2751,reactor,1,standard,WRI,962 MW capacity
+TIHANGE 3,Belgium,50.5342,5.2751,reactor,1,standard,WRI,2053 MW capacity
+Almirante Álvaro Alberto - Unidade I (Antiga Angra I),Brazil,-23.0087,-44.4574,reactor,1,standard,WRI,640 MW capacity
+Almirante Álvaro Alberto - Unidade II (Antiga Angra II),Brazil,-23.0072,-44.4588,reactor,1,standard,WRI,1350 MW capacity
+KOZLODUY,Bulgaria,43.7438,23.7723,reactor,1,standard,WRI,2000 MW capacity
+Bruce A,Canada,44.3391,-81.5747,reactor,1,standard,WRI,3220 MW capacity
+Bruce B,Canada,44.319,-81.6027,reactor,1,standard,WRI,3390 MW capacity
+Darlington,Canada,43.8697,-78.7239,reactor,1,standard,WRI,3740 MW capacity
+Pickering A,Canada,43.8107,-79.0689,reactor,1,standard,WRI,1084 MW capacity
+Pickering B,Canada,43.8096,-79.0639,reactor,1,standard,WRI,2160 MW capacity
+Point Lepreau,Canada,45.0686,-66.4543,reactor,1,standard,WRI,660 MW capacity
+CEFR,China,39.74,116.03,reactor,1,standard,WRI,20 MW capacity
+Changjiang,China,19.46,108.9,reactor,1,standard,WRI,1220 MW capacity
+Daya Bay,China,22.6,114.54,reactor,1,standard,WRI,1888 MW capacity
+Fangchenggang,China,21.67,108.56,reactor,1,standard,WRI,2000 MW capacity
+Fangjiashan,China,30.44,120.94,reactor,1,standard,WRI,2024 MW capacity
+Fuqing,China,25.4426,119.444,reactor,1,standard,WRI,4000 MW capacity
+Hongyanhe,China,39.8,121.48,reactor,1,standard,WRI,4183 MW capacity
+Ling Ao,China,22.6,114.55,reactor,1,standard,WRI,3914 MW capacity
+Ningde,China,27.0446,120.2855,reactor,1,standard,WRI,4072 MW capacity
+Qinshan 2,China,30.433,120.9501,reactor,1,standard,WRI,4101 MW capacity
+Tianwan,China,34.69,119.46,reactor,1,standard,WRI,1980 MW capacity
+Yangjiang,China,21.71,112.26,reactor,1,standard,WRI,4000 MW capacity
+Dukonavy,Czech Republic,49.0852,16.1479,reactor,1,standard,WRI,2040 MW capacity
+Temelín,Czech Republic,49.1796,14.3795,reactor,1,standard,WRI,2133 MW capacity
+Loviisa Y1,Finland,60.3708,26.3468,reactor,1,standard,WRI,992 MW capacity
+Olkiluoto 1,Finland,61.2371,21.4433,reactor,1,standard,WRI,1760 MW capacity
+BELLEVILLE,France,47.5103,2.875,reactor,1,standard,WRI,2620 MW capacity
+BLAYAIS,France,45.256,-0.6932,reactor,1,standard,WRI,3640 MW capacity
+BUGEY,France,45.7973,5.2706,reactor,1,standard,WRI,3580 MW capacity
+CATTENOM,France,49.416,6.2169,reactor,1,standard,WRI,5200 MW capacity
+CHINON,France,47.2254,0.1656,reactor,1,standard,WRI,3620 MW capacity
+CHOOZ,France,50.09,4.7894,reactor,1,standard,WRI,3000 MW capacity
+CIVAUX,France,46.4563,0.6548,reactor,1,standard,WRI,2990 MW capacity
+CRUAS,France,44.6325,4.7546,reactor,1,standard,WRI,3660 MW capacity
+DAMPIERRE,France,47.7321,2.5185,reactor,1,standard,WRI,3560 MW capacity
+FESSENHEIM,France,47.9032,7.5631,reactor,1,standard,WRI,1760 MW capacity
+FLAMANVILLE,France,49.5366,-1.8823,reactor,1,standard,WRI,2660 MW capacity
+GOLFECH,France,44.106,0.8443,reactor,1,standard,WRI,2620 MW capacity
+GRAVELINES,France,51.0141,2.1332,reactor,1,standard,WRI,5460 MW capacity
+NOGENT,France,48.5171,3.5181,reactor,1,standard,WRI,2620 MW capacity
+PALUEL,France,49.8582,0.6354,reactor,1,standard,WRI,5320 MW capacity
+PENLY,France,49.9764,1.2107,reactor,1,standard,WRI,2660 MW capacity
+ST ALBAN,France,45.4043,4.7554,reactor,1,standard,WRI,2670 MW capacity
+ST LAURENT,France,47.7197,1.5783,reactor,1,standard,WRI,1830 MW capacity
+TRICASTIN 1,France,44.3311,4.7311,reactor,1,standard,WRI,3660 MW capacity
+BROKDORF,Germany,53.8506,9.345,reactor,1,standard,WRI,1480 MW capacity
+EMSLAND,Germany,52.4716,7.3204,reactor,1,standard,WRI,1406 MW capacity
+Grohnde,Germany,52.0356,9.4135,reactor,1,standard,WRI,1360 MW capacity
+ISAR-2,Germany,48.6049,12.2936,reactor,1,standard,WRI,1485 MW capacity
+Kernkraft Gundremmingen,Germany,48.515,10.4016,reactor,1,standard,WRI,2572 MW capacity
+NECKARWESTHEIM-2,Germany,49.0408,9.1759,reactor,1,standard,WRI,1400 MW capacity
+PHILIPPSBURG-2,Germany,49.2529,8.4364,reactor,1,standard,WRI,1468 MW capacity
+Paksi Atomerőmű,Hungary,46.5739,18.8536,reactor,1,standard,WRI,1886 MW capacity
+DAE RAJASTHAN,India,24.8747,75.6189,reactor,1,standard,WRI,100 MW capacity
+KAIGA,India,14.865,74.4385,reactor,1,standard,WRI,880 MW capacity
+KAKRAPARA,India,21.2384,73.3489,reactor,1,standard,WRI,440 MW capacity
+KUNDANKULAM,India,8.1691,77.1327,reactor,1,standard,WRI,2000 MW capacity
+Kudankulam,India,8.1689,77.7126,reactor,1,standard,WRI,2000 MW capacity
+M.A.P.P.,India,12.5571,80.1754,reactor,1,standard,WRI,440 MW capacity
+N.A.P.S,India,28.156,78.4089,reactor,1,standard,WRI,440 MW capacity
+R.A.P.S.,India,24.8747,75.6189,reactor,1,standard,WRI,1080 MW capacity
+TARAPUR,India,19.8294,72.6617,reactor,1,standard,WRI,1400 MW capacity
+Bushehr,Iran,28.8298,50.8857,reactor,1,standard,WRI,1000 MW capacity
+Fukushima Daina,Japan,37.3164,141.0265,reactor,1,standard,WRI,4400 MW capacity
+Genkai,Japan,33.5152,129.836,reactor,1,standard,WRI,3478 MW capacity
+Hamaoka,Japan,34.6235,138.1421,reactor,1,standard,WRI,3617 MW capacity
+Higashi-Dori,Japan,41.188,141.3903,reactor,1,standard,WRI,1100 MW capacity
+Ikata,Japan,33.4909,132.3088,reactor,1,standard,WRI,2022 MW capacity
+Kashiwazaki Kariwa,Japan,37.4259,138.5941,reactor,1,standard,WRI,8212 MW capacity
+Mihama,Japan,35.7024,135.9634,reactor,1,standard,WRI,826 MW capacity
+Ohi,Japan,35.5424,135.6544,reactor,1,standard,WRI,4710 MW capacity
+Onagawa,Japan,38.4,141.5,reactor,1,standard,WRI,2174 MW capacity
+Sendai,Japan,31.8335,130.1887,reactor,1,standard,WRI,1780 MW capacity
+Shika,Japan,37.0609,136.7265,reactor,1,standard,WRI,1746 MW capacity
+Shimane,Japan,35.5379,132.9991,reactor,1,standard,WRI,820 MW capacity
+Takahama,Japan,35.5223,135.5036,reactor,1,standard,WRI,3392 MW capacity
+Tokai Daini,Japan,36.4215,140.6028,reactor,1,standard,WRI,1100 MW capacity
+Tomari,Japan,43.0367,140.5125,reactor,1,standard,WRI,2000 MW capacity
+Tsuruga,Japan,35.7519,136.0189,reactor,1,standard,WRI,1160 MW capacity
+Laguna Verde,Mexico,19.7208,-96.4064,reactor,1,standard,WRI,1510 MW capacity
+Borssele Nuclear Power Station,Netherlands,51.4312,3.7174,reactor,1,standard,WRI,485 MW capacity
+Chasnupp,Pakistan,32.392,71.4616,reactor,1,standard,WRI,1330 MW capacity
+Kanupp,Pakistan,24.845,66.7888,reactor,1,standard,WRI,137 MW capacity
+NPP Cernavoda,Romania,44.3215,28.0568,reactor,1,standard,WRI,1298 MW capacity
+Balakovo NPP,Russia,52.0928,47.9539,reactor,1,standard,WRI,4000 MW capacity
+Beloyarsk,Russia,56.8417,61.3225,reactor,1,standard,WRI,1480 MW capacity
+Bilibino,Russia,68.0503,166.5389,reactor,1,standard,WRI,48 MW capacity
+Kalinn NPP,Russia,57.905,35.0614,reactor,1,standard,WRI,4000 MW capacity
+Kola NPP,Russia,67.4667,32.4667,reactor,1,standard,WRI,1760 MW capacity
+Kursk,Russia,51.675,35.6056,reactor,1,standard,WRI,4000 MW capacity
+Leningrad NPP,Russia,59.8528,29.0486,reactor,1,standard,WRI,4000 MW capacity
+Novovoronezh,Russia,51.2822,39.21,reactor,1,standard,WRI,1880 MW capacity
+Rostov NPP,Russia,47.5993,42.3717,reactor,1,standard,WRI,4000 MW capacity
+Smolensk,Russia,54.1647,33.2367,reactor,1,standard,WRI,3000 MW capacity
+Bohunice Nuclear Power Plant Slovakia,Slovakia,48.496,17.6816,reactor,1,standard,WRI,880 MW capacity
+Mochovce Nuclear Power Plant Slovakia,Slovakia,48.2621,18.459,reactor,1,standard,WRI,880 MW capacity
+Krsko (NEK),Slovenia,45.9389,15.516,reactor,1,standard,WRI,696 MW capacity
+Koeberg,South Africa,-33.6737,18.4281,reactor,1,standard,WRI,1800 MW capacity
+Hanbit,South Korea,35.4105,126.4175,reactor,1,standard,WRI,5900 MW capacity
+Hanul,South Korea,37.0931,129.383,reactor,1,standard,WRI,5900 MW capacity
+Kori,South Korea,35.3199,129.2948,reactor,1,standard,WRI,3137 MW capacity
+Shin-Kori,South Korea,35.3271,129.3017,reactor,1,standard,WRI,3340 MW capacity
+Shin-Wolsong,South Korea,35.7221,129.4786,reactor,1,standard,WRI,2000 MW capacity
+Wolsong,South Korea,35.7111,129.4743,reactor,1,standard,WRI,2799 MW capacity
+ASCO GR,Spain,41.2008,0.5679,reactor,1,standard,WRI,1990 MW capacity
+CN ALMARAZ 1,Spain,39.807,-5.6986,reactor,1,standard,WRI,2016 MW capacity
+CN COFRENTES,Spain,39.2134,-1.0509,reactor,1,standard,WRI,1063 MW capacity
+TRILLO,Spain,40.7016,-2.6227,reactor,1,standard,WRI,1003 MW capacity
+VANDELLOS GR 2,Spain,40.9511,0.8662,reactor,1,standard,WRI,1045 MW capacity
+Forsmark,Sweden,60.4028,18.1744,reactor,1,standard,WRI,3227 MW capacity
+Oskarshamn,Sweden,57.413,16.6683,reactor,1,standard,WRI,2603 MW capacity
+Ringhals,Sweden,57.2574,12.1087,reactor,1,standard,WRI,3932 MW capacity
+Kernkraftwerk Beznau,Switzerland,47.552,8.2281,reactor,1,standard,WRI,760 MW capacity
+Kernkraftwerk Gösgen,Switzerland,47.3656,7.968,reactor,1,standard,WRI,1035 MW capacity
+Kernkraftwerk Leibstadt,Switzerland,47.6012,8.1845,reactor,1,standard,WRI,1245 MW capacity
+Kernkraftwerk Mühleberg,Switzerland,46.9689,7.2684,reactor,1,standard,WRI,390 MW capacity
+Chinshan,Taiwan,25.2861,121.5874,reactor,1,standard,WRI,1272 MW capacity
+Kuosheng,Taiwan,25.2025,121.6629,reactor,1,standard,WRI,2040 MW capacity
+Maanshan,Taiwan,21.9589,120.7501,reactor,1,standard,WRI,1902 MW capacity
+Khmelnytska,Ukraine,50.3024,26.6473,reactor,1,standard,WRI,2000 MW capacity
+Rivne (Rouno),Ukraine,51.3245,25.8974,reactor,1,standard,WRI,2835 MW capacity
+South Ukraine,Ukraine,47.812,31.22,reactor,1,standard,WRI,3000 MW capacity
+Zaporozhye,Ukraine,47.5119,34.5863,reactor,1,standard,WRI,6000 MW capacity
+Dungeness B,United Kingdom,50.9133,0.964,reactor,1,standard,WRI,1050 MW capacity
+Hartlepool,United Kingdom,54.6341,-1.1801,reactor,1,standard,WRI,1180 MW capacity
+Heysham 1,United Kingdom,54.0285,-2.916,reactor,1,standard,WRI,1155 MW capacity
+Heysham 2,United Kingdom,54.0285,-2.916,reactor,1,standard,WRI,1230 MW capacity
+Hinkley Point B,United Kingdom,51.2085,-3.1334,reactor,1,standard,WRI,955 MW capacity
+Hunterston B,United Kingdom,55.7204,-4.8964,reactor,1,standard,WRI,965 MW capacity
+Sizewell B,United Kingdom,52.2145,1.6206,reactor,1,standard,WRI,1198 MW capacity
+Torness,United Kingdom,55.9679,-2.4086,reactor,1,standard,WRI,1185 MW capacity
+Arkansas Nuclear One,United States of America,35.311,-93.2351,reactor,1,standard,WRI,1845 MW capacity
+Beaver Valley,United States of America,40.6219,-80.4336,reactor,1,standard,WRI,1846 MW capacity
+Braidwood Generation Station,United States of America,41.2435,-88.2286,reactor,1,standard,WRI,2449 MW capacity
+Browns Ferry,United States of America,34.7042,-87.1189,reactor,1,standard,WRI,3494 MW capacity
+Brunswick Nuclear,United States of America,33.9597,-78.0114,reactor,1,standard,WRI,2003 MW capacity
+Byron Generating Station,United States of America,42.0742,-89.2819,reactor,1,standard,WRI,2449 MW capacity
+Callaway,United States of America,38.7589,-91.7788,reactor,1,standard,WRI,1235 MW capacity
+Calvert Cliffs Nuclear Power Plant,United States of America,38.4344,-76.4417,reactor,1,standard,WRI,1850 MW capacity
+Catawba,United States of America,35.0514,-81.0694,reactor,1,standard,WRI,2410 MW capacity
+Clinton Power Station,United States of America,40.1719,-88.8339,reactor,1,standard,WRI,1138 MW capacity
+Columbia Generating Station,United States of America,46.4711,-119.3339,reactor,1,standard,WRI,1200 MW capacity
+Comanche Peak,United States of America,32.2984,-97.7855,reactor,1,standard,WRI,2430 MW capacity
+Cooper Nuclear Station,United States of America,40.3628,-95.6408,reactor,1,standard,WRI,801 MW capacity
+Davis Besse,United States of America,41.5967,-83.0861,reactor,1,standard,WRI,925 MW capacity
+Diablo Canyon,United States of America,35.2115,-120.8555,reactor,1,standard,WRI,2323 MW capacity
+Donald C Cook,United States of America,41.9756,-86.5652,reactor,1,standard,WRI,2285 MW capacity
+Dresden Generating Station,United States of America,41.39,-88.27,reactor,1,standard,WRI,2018 MW capacity
+Duane Arnold Energy Center,United States of America,42.1011,-91.7781,reactor,1,standard,WRI,679 MW capacity
+Edwin I Hatch,United States of America,31.9342,-82.3447,reactor,1,standard,WRI,1848 MW capacity
+Fermi,United States of America,41.9631,-83.2581,reactor,1,standard,WRI,1281 MW capacity
+Grand Gulf,United States of America,32.0081,-91.0478,reactor,1,standard,WRI,1440 MW capacity
+H B Robinson,United States of America,34.4017,-80.1589,reactor,1,standard,WRI,768 MW capacity
+Harris,United States of America,35.6334,-78.9556,reactor,1,standard,WRI,950 MW capacity
+Indian Point 2,United States of America,41.2706,-73.9527,reactor,1,standard,WRI,1299 MW capacity
+Indian Point 3,United States of America,41.2706,-73.9526,reactor,1,standard,WRI,1012 MW capacity
+James A Fitzpatrick,United States of America,43.5214,-76.4084,reactor,1,standard,WRI,883 MW capacity
+Joseph M Farley,United States of America,31.2231,-85.1116,reactor,1,standard,WRI,1776 MW capacity
+LaSalle Generating Station,United States of America,41.2455,-88.6691,reactor,1,standard,WRI,2340 MW capacity
+Limerick,United States of America,40.2243,-75.5874,reactor,1,standard,WRI,2277 MW capacity
+McGuire,United States of America,35.4331,-80.9486,reactor,1,standard,WRI,2440 MW capacity
+Millstone,United States of America,41.3107,-72.1677,reactor,1,standard,WRI,2162 MW capacity
+Monticello Nuclear Facility,United States of America,45.3338,-93.8493,reactor,1,standard,WRI,685 MW capacity
+Nine Mile Point Nuclear Station,United States of America,43.5211,-76.41,reactor,1,standard,WRI,1901 MW capacity
+North Anna,United States of America,38.06,-77.7897,reactor,1,standard,WRI,1960 MW capacity
+Oconee,United States of America,34.7939,-82.8986,reactor,1,standard,WRI,2666 MW capacity
+PSEG Hope Creek Generating Station,United States of America,39.4666,-75.5377,reactor,1,standard,WRI,1290 MW capacity
+PSEG Salem Generating Station,United States of America,39.4625,-75.5358,reactor,1,standard,WRI,2381 MW capacity
+Palisades,United States of America,42.323,-86.3146,reactor,1,standard,WRI,811 MW capacity
+Palo Verde,United States of America,33.3881,-112.8617,reactor,1,standard,WRI,4209 MW capacity
+Peach Bottom,United States of America,39.7589,-76.2687,reactor,1,standard,WRI,2876 MW capacity
+Perry,United States of America,41.8006,-81.1439,reactor,1,standard,WRI,1311 MW capacity
+Point Beach Nuclear Plant,United States of America,44.2806,-87.5369,reactor,1,standard,WRI,1311 MW capacity
+Prairie Island,United States of America,44.622,-92.6333,reactor,1,standard,WRI,1186 MW capacity
+Quad Cities Generating Station,United States of America,41.7261,-90.3103,reactor,1,standard,WRI,2018 MW capacity
+R E Ginna Nuclear Power Plant,United States of America,43.2777,-77.3099,reactor,1,standard,WRI,614 MW capacity
+River Bend,United States of America,30.757,-91.3327,reactor,1,standard,WRI,1035 MW capacity
+Seabrook,United States of America,42.8992,-70.8489,reactor,1,standard,WRI,1242 MW capacity
+Sequoyah,United States of America,35.2267,-85.0917,reactor,1,standard,WRI,2441 MW capacity
+South Texas Project,United States of America,28.795,-96.0481,reactor,1,standard,WRI,2708 MW capacity
+St Lucie,United States of America,27.3486,-80.2464,reactor,1,standard,WRI,2160 MW capacity
+Surry,United States of America,37.1661,-76.6986,reactor,1,standard,WRI,1695 MW capacity
+TalenEnergy Susquehanna,United States of America,41.0919,-76.1462,reactor,1,standard,WRI,2532 MW capacity
+Turkey Point,United States of America,25.4356,-80.3308,reactor,1,standard,WRI,2861 MW capacity
+V C Summer,United States of America,34.2983,-81.3153,reactor,1,standard,WRI,1029 MW capacity
+Vogtle,United States of America,33.1427,-81.7625,reactor,1,standard,WRI,2430 MW capacity
+Waterford 3,United States of America,29.9953,-90.4716,reactor,1,standard,WRI,1199 MW capacity
+Watts Bar Nuclear Plant,United States of America,35.6021,-84.7895,reactor,1,standard,WRI,2539 MW capacity
+Wolf Creek Generating Station,United States of America,38.2393,-95.6898,reactor,1,standard,WRI,1267 MW capacity
